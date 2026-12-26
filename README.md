@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Jenish Mevada</h1>
 
-<!--
-**Jenish09x/Jenish09x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Flutter Developer · Surat, India</p>
 
-Here are some ideas to get you started:
+<p align="center">Building clean, thoughtful mobile experiences with Flutter and Dart.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About
+
+Flutter developer with 2.5+ years of experience building mobile apps. I enjoy turning ideas into simple, polished experiences.
+
+### Focus
+
+Flutter · Dart · Mobile UI
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/jenish-mevada-377b9126a/)
